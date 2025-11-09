@@ -1,0 +1,5 @@
+{
+  "name": "Quick AI Assistant",
+  "description": "Press Shift+S to open a floating search bar and ask AI anything. A quick and convenient way to get answers without leaving your current context.",
+  "requestFramePermissions": []
+}
